@@ -1,0 +1,22 @@
+{
+  "note": "Windows verified against whisper small/small.en transcripts of audio_source.wav",
+  "audio_sha256": "f68b721c734b4aad4d69f1b3d2be6e941904a96b7aa2ee69926fcaafcf6499e2",
+  "phrases": [
+    {
+      "from": 0,
+      "to": 0,
+      "window": [
+        4.7,
+        6.8
+      ]
+    },
+    {
+      "from": 13,
+      "to": 15,
+      "window": [
+        40.5,
+        47.6
+      ]
+    }
+  ]
+}

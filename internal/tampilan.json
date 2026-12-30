@@ -1,0 +1,18 @@
+﻿{
+  "branch": "main",
+  "handle": "ORBIT",
+  "terminal_cmd": "python -m py_compile {source}",
+  "terminal_lines": ["›"],
+  "badge": "diagnostik",
+  "curvature_radius": 5900,
+  "depth_blur": 0.85,
+  "motion_blur": 0.12,
+  "glow": 0.14,
+  "reflection": 0.26,
+  "background": "#080b10",
+  "string": "#b8d996",
+  "keyword": "#c392dc",
+  "identifier": "#7bc7cf",
+  "cursor": "#d6edff",
+  "cursor_alt": "#f7a4bd"
+}
